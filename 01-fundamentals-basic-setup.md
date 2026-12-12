@@ -1,9 +1,5 @@
 # Terraform — Phase 01: Fundamentals & Environment Setup
 
-> DevOps | Cloud Engineering | Platform Engineering | SRE
-
-**Status:** Completed ✅  
-**Learning environment:** CentOS Stream 9 (VirtualBox)  
 **Lab:** Local Terraform resources — no cloud infrastructure charges
 
 ## Table of Contents
@@ -451,8 +447,6 @@ Use approved authentication and a sandbox account or subscription. Production CI
 
 ## 14. Command Reference
 
-Cleaned reference based on the lab commands and covered workflow; repeated commands, shell-history numbers, typos and unrelated terminal commands are omitted.
-
 | Command | Purpose |
 |---|---|
 | `terraform version` | Check installed version |
@@ -514,8 +508,6 @@ Cleaned reference based on the lab commands and covered workflow; repeated comma
 - [x] Destroyed resources and verified cleanup.
 
 Phase completion is based on successful completion reported by the learner. Example configurations and expected outputs are illustrative, not captured terminal output. Optional cloud authentication and saved-plan examples are reference material, not verified lab results.
-
-**Next:** Phase 02 — HCL, Providers, Resources, Dependencies and Terraform Configuration Files.
 
 ## 18. References
 
