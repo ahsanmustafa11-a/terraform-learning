@@ -113,17 +113,17 @@ Labels and nested blocks depend on the block type and its schema.
 
 | Block | Responsibility | Phase |
 |---|---|---|
-| `terraform` | CLI, provider and backend requirements | 02 / 05 |
-| `provider` | Provider-specific settings | 02 |
-| `resource` | Manage an object's lifecycle | 02 |
-| `data` | Read information from an external system | 03 (preview in 02) |
-| `variable` | Declare inputs | 03 |
-| `output` | Expose results | 03 |
-| `locals` | Name reusable expressions | 03 |
-| `module` | Reuse configuration | 06 |
-| `import` | Adopt existing infrastructure | 09 |
-| `moved` | Refactor addresses safely | 09 |
-| `check` | Evaluate infrastructure assertions | 10 |
+| `terraform` | CLI, provider and backend requirements |
+| `provider` | Provider-specific settings |
+| `resource` | Manage an object's lifecycle |
+| `data` | Read information from an external system |
+| `variable` | Declare inputs |
+| `output` | Expose results |
+| `locals` | Name reusable expressions |
+| `module` | Reuse configuration |
+| `import` | Adopt existing infrastructure |
+| `moved` | Refactor addresses safely |
+| `check` | Evaluate infrastructure assertions |
 
 ```hcl
 resource "aws_subnet" "example" {
@@ -1065,35 +1065,6 @@ deployment-status.txt
 
 Do **not** ignore `.terraform.lock.hcl`. These ignore rules do not remove files already tracked by Git. Check `git status` and staged changes; if credentials were exposed, rotate or revoke them rather than relying on deletion alone.
 
-### Publish notes to GitHub
-
-Suggested structure:
-
-```text
-Terraform-Learning/
-├── .gitignore
-├── Phase-01-Fundamentals/
-└── Phase-02-HCL-and-Resources/
-    ├── README.md
-    ├── versions.tf
-    ├── providers.tf
-    ├── main.tf
-    └── .terraform.lock.hcl
-```
-
-Save this document as `Phase-02-HCL-and-Resources/README.md`. Add only the intended documentation and sanitized configuration files to the index. Once you have completed the exercises, you can commit them from your repository root:
-
-```bash
-git status
-git add .gitignore Phase-02-HCL-and-Resources/
-git diff --cached
-git commit -m "Document Phase 02: HCL, providers, resources and dependencies"
-git push origin main
-```
-
-Adapt the directory and branch names to your repository. Do not publish AWS identity output or saved plans/state.
-
-<a id="section-27"></a>
 ## 27. Official Documentation Links
 
 | Topic | Official documentation |
@@ -1118,5 +1089,3 @@ Adapt the directory and branch names to your repository. Do not publish AWS iden
 | AWS CLI temporary login | [AWS console credentials login](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-sign-in.html) |
 
 ---
-
-**Next:** Phase 03 — Variables, Outputs, Locals and Data Sources.
