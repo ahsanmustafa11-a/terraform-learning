@@ -1,7 +1,5 @@
 # Phase 04 — Terraform expressions, loops and resource lifecycle
 
-**Completed · AWS networking · Beginner to intermediate**
-
 One configuration manages two application subnets, an optional management subnet and individually named security group rules. The lab starts with six managed resources. Enabling the management subnet adds one. Adding and then removing the temporary application rule leaves seven resources for cleanup.
 
 **Quick access** · [Project files](#p11) · [Six labs](#p12) · [Command sequence](#p13)
