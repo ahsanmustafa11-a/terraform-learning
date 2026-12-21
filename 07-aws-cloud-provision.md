@@ -82,6 +82,19 @@ Use **File → Open Folder** to open `phase-07`. Create the folders and files be
 | `phase-07/` | `security.tf`, `storage.tf`, `index.html`, `iam.tf`, `compute.tf`, `outputs.tf` |
 | `phase-07/modules/network/` | `versions.tf`, `main.tf`, `outputs.tf` |
 
+```bash
+mkdir -p ~/terraform-learning/phase-07/modules/network
+
+cd ~/terraform-learning/phase-07
+
+touch .gitignore versions.tf providers.tf backend.tf main.tf \
+security.tf storage.tf index.html iam.tf compute.tf outputs.tf
+
+touch modules/network/{versions.tf,main.tf,outputs.tf}
+
+tree -a
+```
+
 Two local edits are required before deploying. Enter your existing state bucket name in `backend.tf` and your browser's public IPv4 address in `security.tf`. The lab uses the `devops-lab` profile, Terraform 1.10 or newer and AWS provider 5.x.
 
 ### .gitignore
